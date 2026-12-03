@@ -1,11 +1,11 @@
-# 魂核汉化 v3.17
+# 魂核汉化 v3.18.1
 
-适用于 Microsoft Edge 的伊文泰特网页游戏汉化扩展。本版对应游戏构建 `20261126064248v53`，包含 2026 年 11 月 26 日的剧情和界面更新。需要通过原来的游戏入口登录。
+适用于 Microsoft Edge 的伊文泰特网页游戏汉化扩展。本版对应游戏构建 `20261203043814v53`，包含 12 月 3 日的剧情与界面更新，以及 12 月 4 日的技能、道具和任务补译。需要通过原来的游戏入口登录。
 
 ## 下载与安装
 
-1. 打开 [v3.17 发布页](https://github.com/zombiexd/soulcore-hanhua/releases/tag/v3.17)，在 **Assets** 中下载 **soulcore-hanhua-v3.17.zip**。
-2. 把 ZIP 完整解压到一个固定目录。解压后进入 `soulcore-hanhua-v3.17`，确认该目录直接包含 `manifest.json` 和 `bundles`。
+1. 打开 [v3.18.1 发布页](https://github.com/zombiexd/soulcore-hanhua/releases/tag/v3.18.1)，在 **Assets** 中下载 **soulcore-hanhua-v3.18.1.zip**。
+2. 把 ZIP 完整解压到一个固定目录。解压后进入 `soulcore-hanhua-v3.18.1`，确认该目录直接包含 `manifest.json` 和 `bundles`。
 3. 关闭游戏标签页。在 Edge 地址栏打开 `edge://extensions/`，打开 **开发人员模式**。如果列表中已有旧版魂核汉化，先关闭旧版开关。
 4. 点击 **加载解压缩的扩展**，选择包含 `manifest.json` 的目录。扩展加载后，请保留解压目录。
 5. 重新打开游戏。点击工具栏的扩展图标，打开魂核汉化面板，确认出现「四个构建 URL 已匹配」和规则已启用的提示。若工具栏中没有显示该图标，可在 Edge 的扩展菜单中找到它。
